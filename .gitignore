@@ -1,0 +1,19 @@
+# =================================================================
+# Git Ignore File for Basketball Pose Analysis Project
+# =================================================================
+
+# 1. Model Files
+# 용량이 매우 크고, 다운로드 링크를 통해 얻을 수 있으므로 Git으로 관리하지 않습니다.
+*.prototxt
+*.caffemodel
+*.task
+
+# 2. Python Cache & Compiled Files
+# 파이썬 실행 시 자동으로 생성되는 캐시 파일들입니다.
+__pycache__/
+*.pyc
+
+# 3. Output Files
+# 스크립트 실행 결과로 생성되는 이미지나 비디오 파일입니다.
+*.jpg
+*.png
